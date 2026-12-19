@@ -1,0 +1,7 @@
+Trained model: models/crop_recommendation_model.pkl
+Algorithm selected by weighted F1 score: Random Forest
+Training dataset: dataset/Crop recommendation dataset.csv
+Training/test split: 80% / 20% (random_state=42, stratified)
+Model training script: train_model.py
+The model was generated in this environment with scikit-learn 1.8.0.
+For reliable loading, install the same scikit-learn version listed in requirements.txt.

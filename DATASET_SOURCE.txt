@@ -1,0 +1,6 @@
+Dataset: Crop recommendation dataset
+Source: Mendeley Data
+URL: https://data.mendeley.com/datasets/vynxnppr7j/1
+DOI: 10.17632/vynxnppr7j.1
+The dataset CSV was supplied in the user's uploaded archive and included in this project.
+Please retain the source attribution and check the dataset record for its current licence and citation requirements.

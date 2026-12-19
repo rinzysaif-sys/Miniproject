@@ -1,0 +1,10 @@
+{
+  "dataset_rows_after_cleaning": 57000,
+  "dataset_columns": 23,
+  "number_of_crop_classes": 57,
+  "training_samples": 45600,
+  "testing_samples": 11400,
+  "best_model": "Random Forest",
+  "best_accuracy": 1.0,
+  "best_f1_score": 1.0
+}
